@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  /* PES brand colors - dark green, lime accent, neutral grey */
+  --color-pes-dark: #1e5631;
+  --color-pes-dark-hover: #164a27;
+  --color-pes-lime: #7cb342;
+  --color-pes-lime-muted: #a5d66f;
+  --color-pes-gray: #6b7280;
+  --color-pes-gray-light: #e5e7eb;
+}
